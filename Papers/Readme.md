@@ -4,6 +4,10 @@
 * [Parameter estimation of inspiralling compact binaries using 3.5 post-Newtonian gravitational wave phasing: The non-spinning case](https://arxiv.org/abs/gr-qc/0411146)
 * [Binary Black Hole Mergers in the first Advanced LIGO Observing Run](https://arxiv.org/abs/1606.04856)
 * [PSO Eccentric orbit](https://arxiv.org/abs/2307.03736)
+* [Testing the binary black hole nature of a compact binary coalescence
+N. V. Krishnendu, K. G. Arun, Chandra Kant Mishra 2017](https://arxiv.org/abs/1701.06318)
+*[Spin-induced deformations and tests of binary black hole nature using third-generation detectors
+N. V. Krishnendu, Chandra Kant Mishra, K. G. Arun 2019](https://arxiv.org/abs/1811.00317)
 
 # Imp Lecs on GWs
 
